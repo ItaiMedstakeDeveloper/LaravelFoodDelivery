@@ -1,0 +1,482 @@
+/* Custom Color Theme - More Vibrant & Colorful */
+
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --success-gradient: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    --danger-gradient: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    --warning-gradient: linear-gradient(135deg, #ffa751 0%, #ffe259 100%);
+    --info-gradient: linear-gradient(135deg, #00d4ff 0%, #0099ff 100%);
+}
+
+/* Page Background */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+/* Sidebar Enhancement */
+.sidebar-brand {
+    background: var(--primary-gradient) !important;
+    color: white !important;
+}
+
+.sidebar-menu .nav-item.active > .nav-link {
+    background: var(--primary-gradient) !important;
+    color: white !important;
+    border-radius: 8px;
+    margin: 0 10px;
+    padding-left: 20px !important;
+}
+
+.sidebar-menu .nav-item > .nav-link:hover {
+    background: rgba(102, 126, 234, 0.1) !important;
+    color: #667eea !important;
+}
+
+/* Header Enhancement */
+.navbar {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.15) !important;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+/* Card Styling */
+.card {
+    border: none !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
+    transition: all 0.3s ease !important;
+    background: white !important;
+}
+
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12) !important;
+    transform: translateY(-2px) !important;
+}
+
+/* Gradient Card Backgrounds */
+.card-gradient-primary {
+    background: var(--primary-gradient) !important;
+    color: white;
+    border: none !important;
+}
+
+.card-gradient-success {
+    background: var(--success-gradient) !important;
+    color: white;
+    border: none !important;
+}
+
+.card-gradient-danger {
+    background: var(--danger-gradient) !important;
+    color: white;
+    border: none !important;
+}
+
+.card-gradient-warning {
+    background: var(--warning-gradient) !important;
+    color: white;
+    border: none !important;
+}
+
+.card-gradient-info {
+    background: var(--info-gradient) !important;
+    color: white;
+    border: none !important;
+}
+
+/* Stat Cards */
+.stat-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card.primary {
+    border-left-color: #667eea;
+}
+
+.stat-card.primary .stat-icon {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.stat-card.success {
+    border-left-color: #11998e;
+}
+
+.stat-card.success .stat-icon {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+    color: white;
+}
+
+.stat-card.danger {
+    border-left-color: #ff6b6b;
+}
+
+.stat-card.danger .stat-icon {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    color: white;
+}
+
+.stat-card.warning {
+    border-left-color: #ffa751;
+}
+
+.stat-card.warning .stat-icon {
+    background: linear-gradient(135deg, #ffa751 0%, #ffe259 100%);
+    color: white;
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+/* Button Enhancements */
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 500 !important;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4) !important;
+    transition: all 0.3s ease !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6) !important;
+}
+
+.btn-success {
+    background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 15px rgba(17, 153, 142, 0.4) !important;
+}
+
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(17, 153, 142, 0.6) !important;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4) !important;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 107, 0.6) !important;
+}
+
+.btn-warning {
+    background: linear-gradient(135deg, #ffa751 0%, #ffe259 100%) !important;
+    border: none !important;
+    border-radius: 8px !important;
+    color: #333 !important;
+    box-shadow: 0 4px 15px rgba(255, 167, 81, 0.4) !important;
+}
+
+.btn-warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 167, 81, 0.6) !important;
+    color: #333 !important;
+}
+
+/* Badge Styling */
+.badge {
+    border-radius: 6px !important;
+    padding: 6px 12px !important;
+    font-weight: 500 !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+
+.badge.bg-primary {
+    background: var(--primary-gradient) !important;
+}
+
+.badge.bg-success {
+    background: var(--success-gradient) !important;
+}
+
+.badge.bg-danger {
+    background: var(--danger-gradient) !important;
+}
+
+.badge.bg-warning {
+    background: var(--warning-gradient) !important;
+    color: #333 !important;
+}
+
+.badge.bg-info {
+    background: var(--info-gradient) !important;
+}
+
+/* Table Enhancement */
+.table {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+}
+
+.table thead th {
+    border: none !important;
+    font-weight: 600 !important;
+    padding: 15px !important;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #f0f0f0 !important;
+    transition: all 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9ff !important;
+}
+
+.table tbody td {
+    padding: 12px 15px !important;
+    vertical-align: middle !important;
+}
+
+/* Form Controls */
+.form-control,
+.form-select {
+    background: transparent !important;
+    border: none !important;
+    border-bottom: 2px solid #d0d0d0 !important;
+    border-radius: 0 !important;
+    padding: 8px 0 10px 0 !important;
+    transition: all 0.3s ease !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-bottom-color: #667eea !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Floating Labels - Material Design Style */
+.form-floating {
+    position: relative !important;
+}
+
+.form-floating > .form-control,
+.form-floating > .form-select {
+    padding-top: 1.625rem !important;
+    padding-bottom: 0.625rem !important;
+}
+
+.form-floating > label {
+    color: #999 !important;
+    font-size: 1rem !important;
+    position: absolute !important;
+    top: 1rem !important;
+    left: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    cursor: text !important;
+    transition: all 0.3s ease !important;
+    padding: 0 !important;
+}
+
+.form-floating > .form-control:focus ~ label,
+.form-floating > .form-select:focus ~ label,
+.form-floating > .form-control:not(:placeholder-shown) ~ label,
+.form-floating > .form-select:not(:placeholder-shown) ~ label {
+    transform: translateY(-1.5rem) scale(0.85) !important;
+    color: #667eea !important;
+    font-size: 0.75rem !important;
+    font-weight: 500 !important;
+    top: 0.2rem !important;
+}
+
+.form-floating > .form-control:focus ~ label {
+    color: #667eea !important;
+}
+
+/* Page Title Box */
+.page-title-box {
+    background: white !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06) !important;
+}
+
+.page-title-box h4 {
+    color: #333 !important;
+    font-weight: 600 !important;
+}
+
+/* Alert Styling */
+.alert {
+    border: none !important;
+    border-radius: 8px !important;
+    border-left: 5px solid !important;
+}
+
+.alert-primary {
+    background: linear-gradient(
+        135deg,
+        rgba(102, 126, 234, 0.1) 0%,
+        rgba(118, 75, 162, 0.1) 100%
+    ) !important;
+    border-left-color: #667eea !important;
+    color: #667eea !important;
+}
+
+.alert-success {
+    background: linear-gradient(
+        135deg,
+        rgba(17, 153, 142, 0.1) 0%,
+        rgba(56, 239, 125, 0.1) 100%
+    ) !important;
+    border-left-color: #11998e !important;
+    color: #11998e !important;
+}
+
+.alert-danger {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 107, 107, 0.1) 0%,
+        rgba(238, 90, 111, 0.1) 100%
+    ) !important;
+    border-left-color: #ff6b6b !important;
+    color: #ff6b6b !important;
+}
+
+.alert-warning {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 167, 81, 0.1) 0%,
+        rgba(255, 226, 89, 0.1) 100%
+    ) !important;
+    border-left-color: #ffa751 !important;
+    color: #d4940a !important;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    background: transparent !important;
+}
+
+.breadcrumb-item a {
+    color: #667eea !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+}
+
+.breadcrumb-item.active {
+    color: #6c757d !important;
+    font-weight: 500 !important;
+}
+
+/* Avatar Enhancement */
+.avatar-lg {
+    border-radius: 8px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bg-primary-subtle {
+    background: linear-gradient(
+        135deg,
+        rgba(102, 126, 234, 0.15) 0%,
+        rgba(118, 75, 162, 0.15) 100%
+    ) !important;
+}
+
+.bg-success-subtle {
+    background: linear-gradient(
+        135deg,
+        rgba(17, 153, 142, 0.15) 0%,
+        rgba(56, 239, 125, 0.15) 100%
+    ) !important;
+}
+
+.bg-danger-subtle {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 107, 107, 0.15) 0%,
+        rgba(238, 90, 111, 0.15) 100%
+    ) !important;
+}
+
+.bg-warning-subtle {
+    background: linear-gradient(
+        135deg,
+        rgba(255, 167, 81, 0.15) 0%,
+        rgba(255, 226, 89, 0.15) 100%
+    ) !important;
+}
+
+/* Menu Items Styling */
+.nav-link {
+    color: #666 !important;
+    font-weight: 500 !important;
+    border-radius: 8px !important;
+    margin-bottom: 5px !important;
+}
+
+.nav-link:hover {
+    color: #667eea !important;
+    background: rgba(102, 126, 234, 0.08) !important;
+}
+
+.nav-link.active {
+    background: var(--primary-gradient) !important;
+    color: white !important;
+}
+
+/* Modal Enhancements */
+.modal-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    border: none !important;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1) !important;
+}
+
+.modal-footer {
+    background: #f8f9fa !important;
+}
+
+/* Spinner/Loader */
+.spinner-border {
+    border-color: rgba(102, 126, 234, 0.25) !important;
+    border-right-color: #667eea !important;
+}
+
+/* Smooth Transitions */
+* {
+    transition: all 0.3s ease !important;
+}
